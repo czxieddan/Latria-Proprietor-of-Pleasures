@@ -2,7 +2,7 @@
  latria_open_brothel_decision: "유곽 열기"
  latria_open_brothel_decision_desc: "이 땅의[liege|E]에게 이곳에[latria_brothel_government|E]을(를) 여는 허가를 청한다."
  latria_open_brothel_decision_tooltip: "야영지나 상관이 있는 백작령의[liege|E]에게 청원서를 보낸다."
- latria_open_brothel_decision_effect: "[liege|E]에게[latria_brothel_government|E] 개설을 청원한다"
+ latria_open_brothel_decision_effect: "[domicile.domicile_location.county.holder.GetUIName]에게[latria_brothel_government|E] 개설을 청원한다"
  latria_open_brothel_decision_cooldown_tt: "유곽 개설은[GetGameTimeDifferenceForDiffDays( THIS.VarRemaining( 'latria_brothel_charter_cooldown' ))]동안 불가하다"
  latria_brothel_charter.0001.t: "칙허 청원"
  latria_brothel_charter.0001.opening: "이 땅의 영주께,"
@@ -12,3 +12,4 @@
  latria_brothel_charter.0001.refused.t: "청원이 거절됨"
  latria_brothel_charter.0001.refused.desc: "[scope:charter_liege.GetShortUIName]가 칙허를 거절했다."
  latria_refused_brothel_charter_opinion: "유곽 칙허를 거절당함"
+ latria_open_brothel_decision_confirm: "청원서를 보낸다"

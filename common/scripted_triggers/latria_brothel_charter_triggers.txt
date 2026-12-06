@@ -10,7 +10,7 @@ latria_can_open_brothel = {
 	}
 	NOT = { government_has_flag = latria_government_is_brothel }
 	has_gold = 100
-	NOT = { has_variable = latria_brothel_charter_cooldown }
+	NOT = { has_character_flag = latria_brothel_charter_cooldown }
 }
 
 # Does the camp or trade post sit in a county with a holder to petition?

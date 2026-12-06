@@ -48,8 +48,8 @@ latria_brothel_charter_refused_effect = {
 			target = scope:charter_liege
 			modifier = latria_refused_brothel_charter_opinion
 		}
-		set_variable = {
-			name = latria_brothel_charter_cooldown
+		add_character_flag = {
+			flag = latria_brothel_charter_cooldown
 			years = 3
 		}
 	}

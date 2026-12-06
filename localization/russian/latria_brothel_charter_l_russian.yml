@@ -2,7 +2,7 @@
  latria_open_brothel_decision: "Открыть дом удовольствий"
  latria_open_brothel_decision_desc: "Испросить у [liege|E] этих земель дозволения открыть здесь [latria_brothel_government|E]."
  latria_open_brothel_decision_tooltip: "Отправить прошение [liege|E] графства, где стоит ваш лагерь или торговая фактория."
- latria_open_brothel_decision_effect: "Испросить у [liege|E] открыть здесь [latria_brothel_government|E]"
+ latria_open_brothel_decision_effect: "Испросить у [domicile.domicile_location.county.holder.GetUIName] открыть здесь [latria_brothel_government|E]"
  latria_open_brothel_decision_cooldown_tt: "Открытие дома удовольствий недоступно ещё [GetGameTimeDifferenceForDiffDays( THIS.VarRemaining( 'latria_brothel_charter_cooldown' ))]"
  latria_brothel_charter.0001.t: "Прошение о грамоте"
  latria_brothel_charter.0001.opening: "Владельцу этих земель,"
@@ -12,3 +12,4 @@
  latria_brothel_charter.0001.refused.t: "В прошении отказано"
  latria_brothel_charter.0001.refused.desc: "[scope:charter_liege.GetShortUIName] отказал в грамоте."
  latria_refused_brothel_charter_opinion: "Отказал в грамоте на дом удовольствий"
+ latria_open_brothel_decision_confirm: "Отправить прошение"
