@@ -13,10 +13,12 @@
 			government_has_flag = government_is_merchant
 			is_landless_adventurer = yes
 		}
+		NOT = { government_has_flag = latria_government_is_brothel }
 	}
 
 	is_valid_showing_failures_only = {
-		latria_can_open_brothel = yes
+		has_gold = 100
+		NOT = { has_character_flag = latria_brothel_charter_cooldown }
 		latria_brothel_charter_liege_exists = yes
 		custom_tooltip = {
 			text = latria_open_brothel_decision_cooldown_tt
@@ -25,6 +27,9 @@
 	}
 
 	effect = {
+		domicile.domicile_location.county.holder = {
+			save_scope_as = charter_liege
+		}
 		custom_description = {
 			text = latria_open_brothel_decision_effect
 		}
