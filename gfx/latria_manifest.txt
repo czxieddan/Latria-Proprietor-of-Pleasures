@@ -1,0 +1,1 @@
+latria_decision_brothel	gfx/interface/illustrations/decisions/latria_decision_brothel.dds	Decision cover for the brothel charter petition (placeholder: vanilla decision_personal_religious).

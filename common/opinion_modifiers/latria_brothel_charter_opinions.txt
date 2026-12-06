@@ -1,0 +1,6 @@
+﻿# The applicant's standing with a liege who turned the petition down.
+latria_refused_brothel_charter_opinion = {
+	opinion = -50
+	years = 3
+	decaying = yes
+}

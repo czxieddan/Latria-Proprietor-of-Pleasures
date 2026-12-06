@@ -1,0 +1,36 @@
+﻿namespace = latria_brothel_charter
+
+# The liege reads the petition.
+latria_brothel_charter.0001 = {
+	type = letter_event
+	sender = scope:applicant
+	title = latria_brothel_charter.0001.t
+	opening = {
+		desc = latria_brothel_charter.0001.opening
+	}
+	desc = latria_brothel_charter.0001.desc
+
+	trigger = {
+		exists = scope:applicant
+	}
+
+	option = {
+		name = latria_brothel_charter.0001.a
+		ai_chance = {
+			base = 40
+			modifier = {
+				add = 20
+				scope:applicant = { has_trait = generous }
+			}
+		}
+		latria_brothel_charter_granted_effect = yes
+	}
+
+	option = {
+		name = latria_brothel_charter.0001.b
+		ai_chance = {
+			base = 30
+		}
+		latria_brothel_charter_refused_effect = yes
+	}
+}

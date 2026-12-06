@@ -1,0 +1,21 @@
+﻿# Shared checks for the brothel charter petition.
+# The petitioner is a landless merchant or adventurer; the receiver is the
+# holder of the county where the camp or trade post stands.
+
+# May this character send the petition at all?
+latria_can_open_brothel = {
+	OR = {
+		government_has_flag = government_is_merchant
+		is_landless_adventurer = yes
+	}
+	NOT = { government_has_flag = latria_government_is_brothel }
+	has_gold = 100
+	NOT = { has_variable = latria_brothel_charter_cooldown }
+}
+
+# Does the camp or trade post sit in a county with a holder to petition?
+latria_brothel_charter_liege_exists = {
+	has_domicile = yes
+	exists = domicile.domicile_location
+	domicile.domicile_location.county.holder = { always = yes }
+}

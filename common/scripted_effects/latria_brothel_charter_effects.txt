@@ -1,0 +1,56 @@
+﻿# The petition. The applicant saves itself, then the letter goes to the holder
+# of the county where the camp or trade post stands.
+latria_open_brothel_petition_effect = {
+	save_scope_as = applicant
+	domicile.domicile_location.county.holder = {
+		save_scope_as = charter_liege
+		trigger_event = { id = latria_brothel_charter.0001 }
+	}
+}
+
+# The liege grants the charter.
+latria_brothel_charter_granted_effect = {
+	scope:applicant = {
+		change_government = latria_brothel_government
+		add_realm_law = latria_brothel_size_small
+		latria_brothel_charter_strip_company_effect = yes
+		add_gold = -100
+		start_tributary = {
+			contract_group = latria_brothel_patronage
+			suzerain = scope:charter_liege
+		}
+		# Middle of the road: a customary cut, a light name, no carnal licence.
+		tributary_contract_set_obligation_level = { type = latria_brothel_patron_gold level = 2 }
+		tributary_contract_set_obligation_level = { type = latria_brothel_patron_prestige level = 1 }
+		tributary_contract_set_obligation_level = { type = latria_brothel_patron_licence level = 0 }
+	}
+	scope:charter_liege = { add_gold = 100 }
+}
+
+# Trade routes and provisions belong to the company the house takes the place of.
+latria_brothel_charter_strip_company_effect = {
+	while = {
+		limit = { any_trade_route = yes }
+		random_trade_route = { destroy_trade_route = yes }
+	}
+	domicile ?= { change_provisions = 0 }
+}
+
+# The liege refuses. The applicant is told, so the refusal is not silent.
+latria_brothel_charter_refused_effect = {
+	scope:applicant = {
+		send_interface_toast = {
+			type = event_generic_bad
+			title = latria_brothel_charter.0001.refused.t
+			desc = latria_brothel_charter.0001.refused.desc
+		}
+		add_opinion = {
+			target = scope:charter_liege
+			modifier = latria_refused_brothel_charter_opinion
+		}
+		set_variable = {
+			name = latria_brothel_charter_cooldown
+			years = 3
+		}
+	}
+}
