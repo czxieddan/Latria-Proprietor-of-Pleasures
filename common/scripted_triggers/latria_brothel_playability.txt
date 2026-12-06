@@ -1,0 +1,5 @@
+﻿# The playable brothel content ships in this submod, so the main mod's no is
+# overridden here. The rule file only reads this trigger.
+latria_brothel_can_be_played = {
+	always = yes
+}
