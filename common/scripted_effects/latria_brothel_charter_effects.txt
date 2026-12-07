@@ -12,14 +12,35 @@ latria_open_brothel_petition_effect = {
 latria_brothel_charter_granted_effect = {
 	scope:applicant = {
 		save_scope_as = new_brothel_head
-		change_government = latria_brothel_government
-		every_held_title = {
+		# Recreate the landless title as a brothel house title: gaining it is
+		# what makes the engine create the brothel house domicile.
+		random_held_title = {
 			limit = {
 				title_tier = county
 				is_landless_type_title = yes
 			}
-			set_title_name_dynamic = latria_brothel_title_name_001
+			save_scope_as = old_house_title
 		}
+		if = {
+			limit = { exists = scope:old_house_title }
+			destroy_title = scope:old_house_title
+			house ?= {
+				remove_variable = gdp_merchant_house_company_title
+				remove_variable = gdp_merchant_company_reclaim_pending
+			}
+			create_dynamic_title = {
+				name = latria_brothel_title_name_001
+				tier = county
+				type = title_type_latria_brothel_house
+				holder = scope:new_brothel_head
+				article = DEFAULT_TITLE_NAME_ARTICLE
+				save_scope_as = new_house_title
+			}
+		}
+		# Change government last: destroying the old title briefly leaves the
+		# holder titleless, which drops them to the feudal default if the
+		# government were changed first.
+		change_government = latria_brothel_government
 		add_realm_law = latria_brothel_size_small
 		latria_brothel_charter_strip_company_effect = yes
 		remove_short_term_gold = 100
