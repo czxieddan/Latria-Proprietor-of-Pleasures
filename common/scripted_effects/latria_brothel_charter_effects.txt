@@ -39,6 +39,20 @@ latria_brothel_charter_granted_effect = {
 latria_brothel_charter_strip_company_effect = {
 	every_trade_route = { destroy_trade_route = yes }
 	domicile ?= { change_provisions = 0 }
+	# The house is no longer a merchant company: drop the merchant trait and
+	# any company laws carried over from the merchant era.
+	if = {
+		limit = { has_trait = lifestyle_merchant }
+		remove_trait = lifestyle_merchant
+	}
+	if = { limit = { has_realm_law = company_size_small } remove_realm_law = company_size_small }
+	if = { limit = { has_realm_law = company_size_medium } remove_realm_law = company_size_medium }
+	if = { limit = { has_realm_law = company_size_large } remove_realm_law = company_size_large }
+	if = { limit = { has_realm_law = company_size_huge } remove_realm_law = company_size_huge }
+	if = { limit = { has_realm_law = company_purpose_family } remove_realm_law = company_purpose_family }
+	if = { limit = { has_realm_law = company_purpose_artisan } remove_realm_law = company_purpose_artisan }
+	if = { limit = { has_realm_law = company_purpose_creditor } remove_realm_law = company_purpose_creditor }
+	if = { limit = { has_realm_law = company_purpose_caravaneer } remove_realm_law = company_purpose_caravaneer }
 }
 
 # The liege refuses. The applicant is told, so the refusal is not silent.
