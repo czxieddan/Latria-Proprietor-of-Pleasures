@@ -14,7 +14,7 @@ latria_brothel_charter_granted_effect = {
 		change_government = latria_brothel_government
 		add_realm_law = latria_brothel_size_small
 		latria_brothel_charter_strip_company_effect = yes
-		add_gold = -100
+		remove_short_term_gold = 100
 		start_tributary = {
 			contract_group = latria_brothel_patronage
 			suzerain = scope:charter_liege
@@ -29,10 +29,7 @@ latria_brothel_charter_granted_effect = {
 
 # Trade routes and provisions belong to the company the house takes the place of.
 latria_brothel_charter_strip_company_effect = {
-	while = {
-		limit = { any_trade_route = yes }
-		random_trade_route = { destroy_trade_route = yes }
-	}
+	every_trade_route = { destroy_trade_route = yes }
 	domicile ?= { change_provisions = 0 }
 }
 
