@@ -14,3 +14,4 @@
  latria_brothel_charter.0001.refused.desc: "[charter_liege.GetShortUIName] a refusé la charte."
  latria_refused_brothel_charter_opinion: "A refusé ma charte de lupanar"
  latria_open_brothel_decision_confirm: "Envoyer la demande"
+ latria_brothel_title_name_001: "[new_brothel_head.GetHouse.GetBaseNameNoTooltip] Lupanar"

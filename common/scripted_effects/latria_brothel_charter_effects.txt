@@ -11,7 +11,15 @@ latria_open_brothel_petition_effect = {
 # The liege grants the charter.
 latria_brothel_charter_granted_effect = {
 	scope:applicant = {
+		save_scope_as = new_brothel_head
 		change_government = latria_brothel_government
+		every_held_title = {
+			limit = {
+				title_tier = county
+				is_landless_type_title = yes
+			}
+			set_title_name_dynamic = latria_brothel_title_name_001
+		}
 		add_realm_law = latria_brothel_size_small
 		latria_brothel_charter_strip_company_effect = yes
 		remove_short_term_gold = 100

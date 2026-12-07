@@ -14,3 +14,4 @@
  latria_brothel_charter.0001.refused.desc: "[charter_liege.GetShortUIName] has refused the charter."
  latria_refused_brothel_charter_opinion: "Refused my brothel charter"
  latria_open_brothel_decision_confirm: "Send the Petition"
+ latria_brothel_title_name_001: "[new_brothel_head.GetHouse.GetBaseNameNoTooltip] Brothel"

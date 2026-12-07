@@ -14,3 +14,4 @@
  latria_brothel_charter.0001.refused.desc: "[charter_liege.GetShortUIName]가 칙허를 거절했다."
  latria_refused_brothel_charter_opinion: "유곽 칙허를 거절당함"
  latria_open_brothel_decision_confirm: "청원서를 보낸다"
+ latria_brothel_title_name_001: "[new_brothel_head.GetHouse.GetBaseNameNoTooltip]창관"

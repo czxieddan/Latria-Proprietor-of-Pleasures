@@ -14,3 +14,4 @@
  latria_brothel_charter.0001.refused.desc: "[charter_liege.GetShortUIName] отказал в грамоте."
  latria_refused_brothel_charter_opinion: "Отказал в грамоте на дом удовольствий"
  latria_open_brothel_decision_confirm: "Отправить прошение"
+ latria_brothel_title_name_001: "[new_brothel_head.GetHouse.GetBaseNameNoTooltip] Бордель"

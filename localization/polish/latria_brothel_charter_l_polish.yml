@@ -14,3 +14,4 @@
  latria_brothel_charter.0001.refused.desc: "[charter_liege.GetShortUIName] odmówił glejtu."
  latria_refused_brothel_charter_opinion: "Odmówił mi glejtu na dom uciech"
  latria_open_brothel_decision_confirm: "Wyślij petycję"
+ latria_brothel_title_name_001: "[new_brothel_head.GetHouse.GetBaseNameNoTooltip] Dom publiczny"

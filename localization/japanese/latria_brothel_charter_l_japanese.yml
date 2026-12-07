@@ -14,3 +14,4 @@
  latria_brothel_charter.0001.refused.desc: "[charter_liege.GetShortUIName]は特許を断った。"
  latria_refused_brothel_charter_opinion: "遊郭の特許を断られた"
  latria_open_brothel_decision_confirm: "嘆願書を送る"
+ latria_brothel_title_name_001: "[new_brothel_head.GetHouse.GetBaseNameNoTooltip]娼館"
