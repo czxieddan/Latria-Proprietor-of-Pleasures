@@ -42,6 +42,7 @@ latria_brothel_charter_granted_effect = {
 		# government were changed first.
 		change_government = latria_brothel_government
 		add_realm_law = latria_brothel_size_small
+		add_realm_law = latria_brothel_succession_house
 		latria_brothel_charter_strip_company_effect = yes
 		remove_short_term_gold = 100
 		start_tributary = {
