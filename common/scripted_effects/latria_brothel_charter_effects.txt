@@ -16,7 +16,7 @@ latria_brothel_charter_granted_effect = {
 		# what makes the engine create the brothel house domicile.
 		random_held_title = {
 			limit = {
-				title_tier = county
+				tier = tier_county
 				is_landless_type_title = yes
 			}
 			save_scope_as = old_house_title
